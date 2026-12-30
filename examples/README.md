@@ -21,4 +21,4 @@ export BRICKTRACK_API_KEY="your-api-key"   # https://www.bricktrack.dev/signup
 | Node.js | [`nodejs/set_history.mjs`](nodejs/set_history.mjs) |
 | Node.js | [`nodejs/tracked_history.mjs`](nodejs/tracked_history.mjs) |
 
-Questions? Read the [API reference](https://www.bricktrack.dev/docs).
+Questions? Read the [API reference](https://www.bricktrack.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=lego-price-history-api).

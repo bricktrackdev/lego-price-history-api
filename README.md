@@ -1,10 +1,10 @@
 <p align="center">
-  <a href="https://www.bricktrack.dev"><img src="images/banner.png" alt="LEGO Price History API by BrickTrack" width="100%"></a>
+  <a href="https://www.bricktrack.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=lego-price-history-api"><img src="images/banner.png" alt="LEGO Price History API by BrickTrack" width="100%"></a>
 </p>
 
 # LEGO Price History API
 
-[![Get API key](https://img.shields.io/badge/BrickTrack-Get%20an%20API%20key-111827)](https://www.bricktrack.dev/signup) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://www.bricktrack.dev/docs) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Get API key](https://img.shields.io/badge/BrickTrack-Get%20an%20API%20key-111827)](https://www.bricktrack.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=lego-price-history-api) [![API docs](https://img.shields.io/badge/Docs-API%20reference-0EA5E9)](https://www.bricktrack.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=lego-price-history-api) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 The **BrickTrack LEGO Price History API** returns every price BrickTrack read for a LEGO set number on a store over a period, oldest first, with the lowest, highest and average of those prices.
 
@@ -33,7 +33,7 @@ Use it for LEGO price charts, "is this a good price?" features, deal scoring and
 
 ## How it works
 
-1. **[Create a BrickTrack account](https://www.bricktrack.dev/signup)** and copy your API key from [your account](https://www.bricktrack.dev/app#api).
+1. **[Create a BrickTrack account](https://www.bricktrack.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=lego-price-history-api)** and copy your API key from [your account](https://www.bricktrack.dev/app?utm_source=github&utm_medium=referral&utm_campaign=lego-price-history-api#api).
 2. **Call `https://www.bricktrack.dev/api/v1`** with the header `Authorization: Bearer YOUR_API_KEY`.
 3. **Use the result** in your app, or let BrickTrack email you when a price moves.
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 Every price BrickTrack read for a set number on a marketplace over the period, whoever tracks it, oldest first, with the lowest, highest and average of those prices. A price the store gave in another currency than the marketplace's isn't part of it. A history of more than 5000 points is thinned evenly, keeping its first and last point. No credit is used and nothing is read from LEGO, so a set number nobody tracked yet has an empty history; limited to 600 reads per hour. The free plan reads the last 30 days: history_limited says when the period asked for was cut.
 
-`GET https://www.bricktrack.dev/api/v1/history` · **Free** · [API reference](https://www.bricktrack.dev/docs)
+`GET https://www.bricktrack.dev/api/v1/history` · **Free** · [API reference](https://www.bricktrack.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=lego-price-history-api)
 
 ### Request parameters
 
@@ -175,7 +175,7 @@ Example response from the API reference, abridged.
 
 The product's latest state and every price read of the period, oldest first. The history covers every read of this set number on this marketplace, including those made before you added it, so a product added today can come with months of prices; created_at says when you added it. A price the store gave in another currency than the marketplace's isn't part of it. A history of more than 5000 points is thinned evenly, keeping its first and last point. The free plan reads the last 30 days: history_limited says when the period asked for was cut.
 
-`GET https://www.bricktrack.dev/api/v1/products/{id}` · **No credit** · [API reference](https://www.bricktrack.dev/docs)
+`GET https://www.bricktrack.dev/api/v1/products/{id}` · **No credit** · [API reference](https://www.bricktrack.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=lego-price-history-api)
 
 ### Request parameters
 
@@ -350,11 +350,11 @@ Ready-to-run examples live in [`examples/`](examples); each reads your key from 
 
 ### How do I authenticate?
 
-[Create a BrickTrack account](https://www.bricktrack.dev/signup), copy your API key from [your account](https://www.bricktrack.dev/app#api) and send it as `Authorization: Bearer YOUR_API_KEY` with every request to `https://www.bricktrack.dev/api/v1`. Keys start with `brk_`.
+[Create a BrickTrack account](https://www.bricktrack.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=lego-price-history-api), copy your API key from [your account](https://www.bricktrack.dev/app?utm_source=github&utm_medium=referral&utm_campaign=lego-price-history-api#api) and send it as `Authorization: Bearer YOUR_API_KEY` with every request to `https://www.bricktrack.dev/api/v1`. Keys start with `brk_`.
 
 ### How much does it cost?
 
-`GET /history`: Free, `GET /products/{id}`: No credit. BrickTrack is free for 50 products; a product checked daily uses about 30 credits a month and failed checks are refunded. See [BrickTrack pricing](https://www.bricktrack.dev/pricing).
+`GET /history`: Free, `GET /products/{id}`: No credit. BrickTrack is free for 50 products; a product checked daily uses about 30 credits a month and failed checks are refunded. See [BrickTrack pricing](https://www.bricktrack.dev/pricing?utm_source=github&utm_medium=referral&utm_campaign=lego-price-history-api).
 
 ### Why is the history of my set empty?
 
@@ -401,19 +401,19 @@ Use BrickTrack from your own language with a typed client:
 
 ## Support
 
-- 📚 Read the [API reference](https://www.bricktrack.dev/docs).
+- 📚 Read the [API reference](https://www.bricktrack.dev/docs?utm_source=github&utm_medium=referral&utm_campaign=lego-price-history-api).
 - ✉️ Write to [contact@bricktrack.dev](mailto:contact@bricktrack.dev).
-- 🔑 [Get your API key](https://www.bricktrack.dev/signup).
+- 🔑 [Get your API key](https://www.bricktrack.dev/signup?utm_source=github&utm_medium=referral&utm_campaign=lego-price-history-api).
 
 ---
 
 <p align="center">
-  <a href="https://www.bricktrack.dev">
+  <a href="https://www.bricktrack.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=lego-price-history-api">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="images/logo-dark.svg">
       <img src="images/logo.svg" alt="BrickTrack" height="28">
     </picture>
   </a>
   <br>
-  <sub>Built by <a href="https://www.bricktrack.dev">BrickTrack</a>. Examples are released under the MIT license.</sub>
+  <sub>Built by <a href="https://www.bricktrack.dev?utm_source=github&amp;utm_medium=referral&amp;utm_campaign=lego-price-history-api">BrickTrack</a>. Examples are released under the MIT license.</sub>
 </p>
